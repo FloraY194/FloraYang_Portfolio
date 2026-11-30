@@ -1,0 +1,103 @@
+
+/* Global Color Variables */
+:root {
+    --bg-color: #FAF1E5;
+    --primary-color: #B66B38;
+    --card-color: #FFFAF4;
+    --text-color: #59473A;
+}
+
+/* Global Styles */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
+
+/* Heading Styles */
+h1 {
+    color: var(--primary-color);
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--card-color);
+}
+
+.navbar-brand {
+    color: var(--primary-color);
+    font-size: 28px;
+}
+
+.nav-link {
+    color: var(--text-color);
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Profile Placeholder */
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #EBD8C2;
+    color: #BFA58C;
+    font-size: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* FLORA Personal Branding */
+.flora-name {
+    gap: 10px;
+}
+
+.letter-box {
+    width: 110px;
+}
+
+.letter-box h1 {
+    font-size: clamp(40px, 8vw, 90px);
+    font-weight: 700;
+    margin-bottom: 0;
+    color: var(--primary-color);
+}
+
+.letter-box p {
+    font-size: clamp(9px, 1.5vw, 14px);
+    margin-bottom: 0;
+}
+
+/* Last Name */
+.last-name {
+    font-size: 24px;
+    letter-spacing: 10px;
+    font-weight: 400;
+}
+
+/* FLORA Hover Effect */
+.letter-box {
+    transition: transform 0.3s ease;
+}
+
+.letter-box:hover {
+    transform: translateY(-8px);
+}
+
+.letter-box:hover h1 {
+    color: #8E431E;
+}
+
+.letter-box:hover p {
+    color: var(--primary-color);
+}
