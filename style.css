@@ -101,3 +101,57 @@ h1 {
 .letter-box:hover p {
     color: var(--primary-color);
 }
+/* CTA Buttons */
+.btn-primary {
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: #8E431E;
+    --bs-btn-hover-border-color: #8E431E;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: var(--primary-color);
+    --bs-btn-hover-border-color: var(--primary-color);
+}
+/* About Me Section */
+
+.section-title {
+    color: var(--primary-color);
+}
+
+#about {
+    background-color: var(--card-color);
+}
+
+.about-photo {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 3 / 4;
+    background-color: #EBD8C2;
+    color: #BFA58C;
+    font-size: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Navigation scroll settings */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+/* Certificate Cards */
+
+.certificate-card {
+    background-color: var(--card-color);
+    color: var(--primary-color);
+}
+
+.certificate-card a {
+    color: var(--primary-color);
+}
