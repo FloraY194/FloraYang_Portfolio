@@ -1,4 +1,3 @@
-
 /* Global Color Variables */
 :root {
     --bg-color: #FAF1E5;
@@ -42,6 +41,11 @@ h1 {
     min-height: 85vh;
     display: flex;
     align-items: center;
+    /* Decorative technology background */
+    background-image: url("images/tech-background.svg");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100% auto;
 }
 
 /* Profile Placeholder */
@@ -56,6 +60,7 @@ h1 {
     align-items: center;
     justify-content: center;
 }
+
 .profile-photo img {
     width: 100%;
     height: 100%;
@@ -108,6 +113,7 @@ h1 {
 .letter-box:hover p {
     color: var(--primary-color);
 }
+
 /* CTA Buttons */
 .btn-primary {
     --bs-btn-bg: var(--primary-color);
@@ -122,6 +128,7 @@ h1 {
     --bs-btn-hover-bg: var(--primary-color);
     --bs-btn-hover-border-color: var(--primary-color);
 }
+
 /* About Me Section */
 
 .section-title {
@@ -134,7 +141,7 @@ h1 {
 
 .about-photo {
     width: 100%;
-    max-width: 320px;
+    max-width: 350px;
     aspect-ratio: 3 / 4;
     background-color: #EBD8C2;
     color: #BFA58C;
@@ -145,6 +152,12 @@ h1 {
     justify-content: center;
 }
 
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
 
 /* Navigation scroll settings */
 html {
@@ -157,11 +170,14 @@ html {
 .certificate-card {
     background-color: var(--card-color);
     color: var(--primary-color);
+    width: 180px;
+    max-width: 100%;
 }
 
 .certificate-card a {
     color: var(--primary-color);
 }
+
 /* Projects Section */
 
 #projects {
@@ -187,4 +203,19 @@ html {
 
 .project-card a {
     color: var(--primary-color);
+}
+
+/* Contact Section */
+.contact-link {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    color: #8E431E;
+}
+
+/* Footer */
+footer {
+    background-color: var(--card-color);
 }
