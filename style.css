@@ -133,6 +133,7 @@ h1 {
 
 .section-title {
     color: var(--primary-color);
+    font-family: Georgia, serif;
 }
 
 #about {
